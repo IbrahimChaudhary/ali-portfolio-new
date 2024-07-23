@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Hind_Siliguri } from "next/font/google";
 import "./globals.css";
-
 const hind_siliguri = Hind_Siliguri({
   subsets: ["bengali", "latin", "latin-ext"],
   weight: ["300", "400", "500", "600", "700"],
@@ -19,10 +18,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <head>
-        <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-      </head>
-      <body className={hind_siliguri.className}>{children}</body>
+      <body
+        className={`${hind_siliguri.className} flex justify-center items-center w-full bg-background overflow-x-hidden`}
+      >
+        {children}
+      </body>
     </html>
   );
 }

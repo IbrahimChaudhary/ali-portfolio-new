@@ -1,4 +1,3 @@
-import AOS from "aos";
 type SectionStarterPropsTypes = {
   heading: string;
   subheading: string;
@@ -9,10 +8,9 @@ export default function SectionStarter({
   subheading,
   description,
 }: SectionStarterPropsTypes) {
-  AOS.init();
   return (
     <>
-      <div data-aos="fade-in">
+      <div>
         <div>{heading}</div>
         <div>{subheading}</div>
         <div>{description}</div>

@@ -22,14 +22,11 @@ import { skillPercentageData } from "@/app/data/skills-percentage-data";
 import { servicesCardData } from "@/app/data/services-card-data";
 import { TestimonilaCarousel } from "./testimonial-carousel";
 import { WorkCarousel } from "./work-carousel";
-import AOS from "aos";
-import "aos/dist/aos.css"; 
 
 export default function Home() {
-  AOS.init();
   return (
     <>
-      <div data-aos="fade-in">
+      <div className="w-full max-w-[1370px] min-w-[300px]  ">
         <Nav />
         <Ham />
         <Hero />
