@@ -1,3 +1,4 @@
+import Link from "next/link";
 export default function Nav() {
   return (
     <>
@@ -10,7 +11,9 @@ export default function Nav() {
           <div>Work</div>
           <div>Contact</div>
         </div>
-        <button>download CV</button>
+        <Link href="/cv.pdf" download>
+          <button>download CV</button>
+        </Link>
       </div>
     </>
   );
