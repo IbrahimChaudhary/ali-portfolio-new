@@ -1,6 +1,6 @@
 import * as React from "react";
-import { portfolioCardData } from "@/app/data/portfolio-card-data";
-import { portfolioCradType } from "@/app/types/all-types";
+import { portfolioCardData } from "@/data/portfolio-card-data";
+import { portfolioCradType } from "@/types/all-types";
 import {
   Carousel,
   CarouselContent,
@@ -18,9 +18,9 @@ export function WorkCarousel() {
           opts={{
             align: "center",
           }}
-          className="w-[90%]"
+          className="w-[90%] flex flex-col justify-center items-center"
         >
-          <CarouselContent>
+          <CarouselContent className="relative">
             {portfolioCardData.map((portfolioCard: portfolioCradType) => (
               <CarouselItem
                 key={nanoid()}
@@ -32,8 +32,11 @@ export function WorkCarousel() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious />
-          <CarouselNext />
+
+          <div className="flex mt-7 mr-10 gap-8  ">
+            <CarouselPrevious className="md:ml-2" />
+            <CarouselNext className="md:mr-2" />
+          </div>
         </Carousel>
       </div>
     </>

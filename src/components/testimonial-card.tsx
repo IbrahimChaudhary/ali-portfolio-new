@@ -10,7 +10,7 @@ export default function TestimonialCard({
   return (
     <>
       <div className="">
-        <blockquote className="text-xl italic font-semibold text-gray-900 dark:text-white">
+        <blockquote className="text-xl italic font-semibold  text-white">
           <p>
             "Flowbite is just awesome. It contains tons of predesigned
             components and pages starting from login screen to complex
