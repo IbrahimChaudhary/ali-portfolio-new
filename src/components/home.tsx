@@ -11,22 +11,22 @@ import ServicesCard from "./services-cared";
 import { WorkMarquee } from "./work-marquee";
 import Contact from "./contact";
 import Footer from "./footer";
-import { skillCardData } from "@/app/data/skills-card-data";
+import { skillCardData } from "@/data/skills-card-data";
 import {
   servicesCardType,
   skillCardType,
   skillPercentageType,
-} from "@/app/types/all-types";
+} from "@/types/all-types";
 import { nanoid } from "nanoid";
-import { skillPercentageData } from "@/app/data/skills-percentage-data";
-import { servicesCardData } from "@/app/data/services-card-data";
-import { TestimonilaCarousel } from "./testimonial-carousel";
+import { skillPercentageData } from "@/data/skills-percentage-data";
+import { servicesCardData } from "@/data/services-card-data";
+import { TestimonialCarousel } from "./testimonial-carousel";
 import { WorkCarousel } from "./work-carousel";
 
 export default function Home() {
   return (
     <>
-      <div className="w-full max-w-[1370px] min-w-[300px]  ">
+      <div className="w-full max-w-[1370px] min-w-[300px] px-3 ">
         <Nav />
         <Ham />
         <Hero />
@@ -36,7 +36,7 @@ export default function Home() {
           subheading="I am skilled and experienced"
           heading="MY SKILLS"
         />
-        <div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 ">
           {skillCardData.map((skillCard: skillCardType) => {
             return (
               <MySkillsCard
@@ -49,7 +49,7 @@ export default function Home() {
             );
           })}
         </div>
-        <div>
+        <div className="grid grid-col-1 md:grid-cols-2 my-12 gap-7">
           {skillPercentageData.map((skillPercentage: skillPercentageType) => {
             return (
               <SkillPercentage
@@ -65,7 +65,7 @@ export default function Home() {
           description="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent rhoncus lectus nisi, volutpat volutpat ex euismod sit amet. Aenean mollis pharetra mauris, id egestas enim vulputate vel. "
           subheading="I provide the best service for you."
         />
-        <div>
+        <div className="grid grid-col-1 md:grid-cols-2 my-12 gap-7">
           {servicesCardData.map((servricesCard: servicesCardType) => {
             return (
               <ServicesCard
@@ -78,18 +78,19 @@ export default function Home() {
           })}
         </div>
         <SectionStarter
-          heading="MY SERVICES"
+          heading="MY WORK"
           description="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent rhoncus lectus nisi, volutpat volutpat ex euismod sit amet. Aenean mollis pharetra mauris, id egestas enim vulputate vel. "
-          subheading="I provide the best service for you."
+          subheading="The projects I've been working on.
+"
         />
         <WorkCarousel />
-        <Contact />
+        {/* <Contact /> */}
         <SectionStarter
-          heading="MY SERVICES"
+          heading="TESTIMONIALS"
           description="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent rhoncus lectus nisi, volutpat volutpat ex euismod sit amet. Aenean mollis pharetra mauris, id egestas enim vulputate vel. "
-          subheading="I provide the best service for you."
+          subheading="Feedback from my clients."
         />
-        <TestimonilaCarousel />
+        <TestimonialCarousel />
         <Footer />
       </div>
     </>

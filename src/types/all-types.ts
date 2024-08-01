@@ -10,7 +10,7 @@ export type skillPercentageType = {
   percent: number;
 };
 export type servicesCardType = {
-  icon: string;
+  icon: React.ReactNode;
   heading: string;
   description: string;
 };
@@ -22,4 +22,8 @@ export type testimonialsTypes = {
   img: string;
   name: string;
   designation: string;
+};
+export type navLinksTypes = {
+  title: string;
+  link: string;
 };
