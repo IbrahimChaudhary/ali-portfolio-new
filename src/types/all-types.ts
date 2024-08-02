@@ -27,3 +27,7 @@ export type navLinksTypes = {
   title: string;
   link: string;
 };
+export type directionCardTypes ={
+  img: string;
+  head: string;
+}

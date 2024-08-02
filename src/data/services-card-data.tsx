@@ -8,25 +8,25 @@ export const servicesCardData: servicesCardType[] = [
   {
     icon: <Palette strokeWidth={1} className={iconClassNames} />,
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent rhoncus lectus nisi, volutpat volutpat ex euismod sit amet. Aenean mollis pharetra mauris, id egestas enim vulputate vel. ",
-    heading: "UI Design",
+    "Crafting intuitive and engaging user experiences that seamlessly blend functionality and aesthetics. My designs ensure users can easily navigate and enjoy your digital platforms.",
+    heading: "UI/UX Design",
   },
   {
     icon: <UserPen strokeWidth={1} className={iconClassNames} />,
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent rhoncus lectus nisi, volutpat volutpat ex euismod sit amet. Aenean mollis pharetra mauris, id egestas enim vulputate vel. ",
-    heading: "UX Design",
+      "Creating unique and memorable logos that perfectly represent your brand identity. My designs capture the essence of your business and leave a lasting impression.",
+    heading: "Logo Design",
   },
   {
     icon: <Globe strokeWidth={1} className={iconClassNames} />,
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent rhoncus lectus nisi, volutpat volutpat ex euismod sit amet. Aenean mollis pharetra mauris, id egestas enim vulputate vel. ",
+      "Designing responsive, user-friendly websites that captivate and engage your audience. My web designs are tailored to reflect your brand and drive results.",
     heading: "Web Design",
   },
   {
     icon: <Medal strokeWidth={1} className={iconClassNames} />,
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent rhoncus lectus nisi, volutpat volutpat ex euismod sit amet. Aenean mollis pharetra mauris, id egestas enim vulputate vel. ",
+      "Building strong, memorable brand identities that resonate with your target audience. My branding solutions help you stand out and create a lasting impression.",
     heading: "Branding",
   },
 ];

@@ -1,19 +1,18 @@
-import Link from "next/link";
+import { Button } from "./ui/button";
+
 export default function Nav() {
   return (
     <>
-      <div className=" hidden lg:flex  bg-red-400 justify-around">
-        <div>ali jaddon</div>
-        <div className="flex gap-10">
-          <div>About</div>
-          <div>Skills</div>
-          <div>Services</div>
-          <div>Work</div>
-          <div>Contact</div>
+      <div className=" hidden lg:flex bg-black  justify-between items-center mt-6">
+
+          <img  className="w-[8%]" src="/personal/ali portfolio-logo.png" alt="" />
+
+        <div className="flex gap-10 ">
+          <div>Home</div>
+          <div>Case Study</div>
+          <div>Portfolio</div>
         </div>
-        <Link href="/cv.pdf" download>
-          <button>download CV</button>
-        </Link>
+        <Button className="bg-green-600">Visit Up-Work </Button>
       </div>
     </>
   );

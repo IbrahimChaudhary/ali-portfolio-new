@@ -4,19 +4,12 @@ export const navLinks = [
     link: "/",
   },
   {
-    title: "Home",
+    title: "Portfolio",
     link: "/",
   },
   {
-    title: "Home",
+    title: "Case Study",
     link: "/",
   },
-  {
-    title: "Home",
-    link: "/",
-  },
-  {
-    title: "Home",
-    link: "/",
-  },
+  
 ];

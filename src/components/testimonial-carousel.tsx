@@ -11,7 +11,7 @@ export function TestimonialCarousel() {
       setCurrentIndex(
         (prevIndex: number) => (prevIndex + 1) % testimonialsData.length
       );
-    }, 1500); // Change testimonial every 3 seconds
+    }, 3500); // Change testimonial every 3 seconds
 
     return () => clearInterval(interval);
   }, []);
@@ -24,7 +24,7 @@ export function TestimonialCarousel() {
         <div className="flex justify-between items-center ">
           <p className="mt-4 text-right font-semibold flex justify-start gap-4">
             <Avatar>
-              <AvatarImage src="https://github.com/shadcn.png" />
+              <AvatarImage src={testimonialsData[currentIndex].img} />
               <AvatarFallback>CN</AvatarFallback>
             </Avatar>
             <div className="flex flex-col text-sm items-start ">
