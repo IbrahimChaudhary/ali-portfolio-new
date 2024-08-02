@@ -1,4 +1,4 @@
-import { skillCardType } from "@/app/types/all-types";
+import { skillCardType } from "@/types/all-types";
 import Link from "next/link";
 export default function MySkillsCard({
   time,

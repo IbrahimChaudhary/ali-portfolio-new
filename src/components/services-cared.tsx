@@ -1,4 +1,4 @@
-import { servicesCardType } from "@/app/types/all-types";
+import { servicesCardType } from "@/types/all-types";
 import Link from "next/link";
 export default function ServicesCard({
   description,

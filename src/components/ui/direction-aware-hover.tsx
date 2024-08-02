@@ -21,8 +21,7 @@ export const DirectionAwareHover = ({
 }) => {
   const ref = useRef<HTMLDivElement>(null);
 
-  const [direction, setDirection] = useState<
-    "top" | "bottom" | "left" | "right" | string
+  const [direction, setDirection] = useState< string
   >("left");
 
   
@@ -47,7 +46,7 @@ export const DirectionAwareHover = ({
         >
           <motion.div className="group-hover/card:block hidden absolute inset-0 w-full h-full bg-black/40 z-10 transition duration-500" />
           <motion.div
-            variants={variants}
+            // variants={variants}
             className="h-full w-full relative bg-gray-50 dark:bg-black"
             transition={{
               duration: 0.2,
@@ -57,7 +56,7 @@ export const DirectionAwareHover = ({
             <Image
               alt="image"
               className={cn(
-                "h-full w-full object-contain scale-[1.15]",
+                "h-full w-full object-cover ",
                 imageClassName
               )}
               width="1000"
@@ -72,7 +71,7 @@ export const DirectionAwareHover = ({
               ease: "easeOut",
             }}
             className={cn(
-              "text-white absolute bottom-4 left-4 z-40",
+              "text-white font-bold w-full justify-center absolute top-[50%] flex items-center text-5xl z-40",
               childrenClassName
             )}
           >
@@ -84,28 +83,28 @@ export const DirectionAwareHover = ({
   );
 };
 
-const variants = {
-  initial: {
-    x: 0,
-  },
+// const variants = {
+//   initial: {
+//     x: 0,
+//   },
 
-  exit: {
-    x: 0,
-    y: 0,
-  },
-  top: {
-    y: 20,
-  },
-  bottom: {
-    y: -20,
-  },
-  left: {
-    x: 20,
-  },
-  right: {
-    x: -20,
-  },
-};
+//   exit: {
+//     x: 0,
+//     y: 0,
+//   },
+//   top: {
+//     y: 20,
+//   },
+//   bottom: {
+//     y: -20,
+//   },
+//   left: {
+//     x: 20,
+//   },
+//   right: {
+//     x: -20,
+//   },
+// };
 
 const textVariants = {
   initial: {

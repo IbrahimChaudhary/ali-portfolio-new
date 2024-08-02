@@ -5,7 +5,7 @@ import { nanoid } from "nanoid";
 
 export default function PortfolioGrid() {
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-2 gap-32">
+    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-9">
       {portfolioCardPageData.map((portfolioCard: directionCardTypes) => {
         return(
        <DirectionAwareHover imageUrl={portfolioCard.img}>

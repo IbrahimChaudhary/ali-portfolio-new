@@ -3,7 +3,7 @@ export type skillCardType = {
   time: string;
   post: string;
   company: string;
-  description: string;
+  description?: string;
 };
 export type skillPercentageType = {
   skill: string;

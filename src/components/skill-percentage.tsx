@@ -1,4 +1,4 @@
-import { skillPercentageType } from "@/app/types/all-types";
+import { skillPercentageType } from "@/types/all-types"
 export default function SkillPercentage({
   percent,
   skill,

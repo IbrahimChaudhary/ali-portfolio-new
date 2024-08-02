@@ -1,5 +1,5 @@
 import { Button } from "./ui/button";
-
+import Link from "next/link";
 export default function Nav() {
   return (
     <>
@@ -10,9 +10,11 @@ export default function Nav() {
         <div className="flex gap-10 ">
           <div>Home</div>
           <div>Case Study</div>
-          <div>Portfolio</div>
+          <Link href={"/portfolio"}> <div>Portfolio</div> </Link>
         </div>
-        <Button className="bg-green-600">Visit Up-Work </Button>
+        <Link href={"https://www.upwork.com/fl/~01aebf3d6d964328b3"}>
+        <Button className="bg-green-600 hover:bg-opacity-55 hover:bg-green-600">Visit Up-Work </Button>
+        </Link>
       </div>
     </>
   );

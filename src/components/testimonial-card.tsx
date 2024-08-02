@@ -1,4 +1,4 @@
-import { testimonialsTypes } from "@/app/types/all-types";
+import { testimonialsTypes } from "@/types/all-types";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 
 export default function TestimonialCard({

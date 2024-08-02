@@ -8,7 +8,6 @@ import SectionStarter from "./section-starter";
 import MySkillsCard from "./my-skills-card";
 import SkillPercentage from "./skill-percentage";
 import ServicesCard from "./services-cared";
-import { WorkMarquee } from "./work-marquee";
 import Contact from "./contact";
 import Footer from "./footer";
 import { skillCardData } from "@/data/skills-card-data";
@@ -41,6 +40,7 @@ export default function Home() {
           {skillCardData.map((skillCard: skillCardType) => {
             return (
               <MySkillsCard
+              
                 company={skillCard.company}
           
                 post={skillCard.post}
