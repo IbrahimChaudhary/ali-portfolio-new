@@ -2,24 +2,65 @@ import { directionCardTypes } from "@/types/all-types";
 export const portfolioCardPageData: directionCardTypes[] = [
   {
     head: "image 1",
-    img: "/portfolio/p1.jpg",
+    img: "/portfolio/logo branding.png",
   },
   {
       head: "image 2",
-    img: "/portfolio/p4.jpg",
+    img: "/portfolio/logo real estate.png",
   },
   {
       head: "image 3",
-    img: "/portfolio/p2.jpg",
+    img: "/portfolio/skin care social.png",
   },
   {
       head: "image 4",
-    img: "/portfolio/p3.jpg",
+    img: "/portfolio/all-purpose.png",
   },
 
   {
-      head: "image 5",
-    img: "/portfolio/p7.png",
+    head: "image 5",
+    img: "/portfolio/car-cover.png",
+  },
+
+  {
+    head: "image 5",
+    img: "/portfolio/highway-bridge.png",
+  },
+
+  {
+    head: "image 5",
+    img: "/portfolio/OILS.png",
+  },
+
+  {
+    head: "image 5",
+    img: "/portfolio/visual 2.png",
+  },
+
+  
+  {
+    head: "image 5",
+    img: "/portfolio/visual 5.png",
+  },
+
+  {
+    head: "image 5",
+    img: "/portfolio/visual 6.png",
+  },
+
+  {
+    head: "image 5",
+    img: "/portfolio/websites/school website.png",
+  },
+
+  {
+    head: "image 5",
+    img: "/portfolio/websites/social media.png",
+  },
+
+  {
+    head: "image 5",
+    img: "/portfolio/reero branding.png",
   },
  
 ];

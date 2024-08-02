@@ -19,7 +19,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${hind_siliguri.className} flex justify-center items-center w-full bg-background overflow-x-hidden`}
+        className={`${hind_siliguri.className} flex justify-center items-center w-full bg-background overflow-x-hidden p-5`}
       >
         {children}
       </body>
