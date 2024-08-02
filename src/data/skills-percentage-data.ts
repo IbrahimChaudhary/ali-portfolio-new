@@ -2,19 +2,19 @@ import { skillPercentageType } from "../types/all-types";
 export const skillPercentageData: skillPercentageType[] = [
   {
     skill: "Web Dev",
-    percent: 92,
+    percent: 85,
   },
   {
     skill: "Marketing",
-    percent: 50,
+    percent: 92,
   },
   {
     skill: "UI/UX Design",
-    percent: 70,
+    percent: 90,
   },
 
   {
-    skill: "SEO",
-    percent: 40,
+    skill: "Graphic Design",
+    percent: 95,
   },
 ];

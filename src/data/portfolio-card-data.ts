@@ -2,21 +2,20 @@ import { portfolioCradType } from "../types/all-types";
 
 export const portfolioCardData: portfolioCradType[] = [
   {
-    img: "/test.jpg",
+    img: "/portfolio/p1.jpg",
   },
   {
-    img: "/test.jpg",
+    img: "/portfolio/p4.jpg",
   },
   {
-    img: "/test.jpg",
+    img: "/portfolio/p2.jpg",
   },
   {
-    img: "/test.jpg",
+    img: "/portfolio/p3.jpg",
   },
+
   {
-    img: "h/test.jpg",
+    img: "/portfolio/p7.png",
   },
-  {
-    img: "h/test.jpg",
-  },
+ 
 ];

@@ -32,16 +32,17 @@ export default function Home() {
         <Hero />
         <Aboutus />
         <SectionStarter
-          description="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent rhoncus lectus nisi, volutpat volutpat ex euismod sit amet. Aenean mollis pharetra mauris, id egestas enim vulputate vel. "
+          description="I excel in graphic design, UI/UX design, digital marketing, and  development. My diverse skill set allows me to create visually appealing designs, intuitive user interfaces, and effective marketing strategies. With a passion for creativity and a commitment to excellence, I deliver impactful solutions that drive results."
           subheading="I am skilled and experienced"
           heading="MY SKILLS"
+          
         />
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 ">
           {skillCardData.map((skillCard: skillCardType) => {
             return (
               <MySkillsCard
                 company={skillCard.company}
-                description={skillCard.description}
+          
                 post={skillCard.post}
                 time={skillCard.time}
                 key={nanoid()}
@@ -62,7 +63,7 @@ export default function Home() {
         </div>
         <SectionStarter
           heading="MY SERVICES"
-          description="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent rhoncus lectus nisi, volutpat volutpat ex euismod sit amet. Aenean mollis pharetra mauris, id egestas enim vulputate vel. "
+          description="I offer expert graphic design, UI/UX design, digital marketing, and WordPress development. My services are tailored to meet your unique needs, ensuring high-quality results and customer satisfaction. Let me help you achieve your goals with creative and effective solutions."
           subheading="I provide the best service for you."
         />
         <div className="grid grid-col-1 md:grid-cols-2 my-12 gap-7">
@@ -79,15 +80,15 @@ export default function Home() {
         </div>
         <SectionStarter
           heading="MY WORK"
-          description="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent rhoncus lectus nisi, volutpat volutpat ex euismod sit amet. Aenean mollis pharetra mauris, id egestas enim vulputate vel. "
+          description="Explore my portfolio to see a collection of my recent projects. From innovative web designs to impactful branding and effective digital marketing campaigns, each project showcases my commitment to creativity and excellence. "
           subheading="The projects I've been working on.
 "
         />
         <WorkCarousel />
-        {/* <Contact /> */}
+        <Contact/>
         <SectionStarter
-          heading="TESTIMONIALS"
-          description="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent rhoncus lectus nisi, volutpat volutpat ex euismod sit amet. Aenean mollis pharetra mauris, id egestas enim vulputate vel. "
+          heading="FEEDBACK"
+          description="Here’s what my clients have to say about my work. Their positive feedback and success stories reflect my dedication to delivering top-quality design and digital solutions."
           subheading="Feedback from my clients."
         />
         <TestimonialCarousel />
