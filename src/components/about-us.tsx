@@ -20,16 +20,7 @@ export default function Aboutus() {
           <div className={`${classes}`}>My Mission</div>
           <div className={`${classes}`}>My Goal</div>
         </div>
-        <div className="relative h-[300px] my-12 w-full flex justify-center items-center">
-          <div className="absolute inset-0 bg-center bg-no-repeat bg-cover bg-[url('/test.jpg')] opacity-40"></div>
-          <div className="absolute inset-0 bg-black opacity-20"></div>
-          <div className="relative opacity-100 z-10  border-l border-b border-l-white h-[70%] w-[90%] flex justify-end flex-col pb-6 px-5">
-            <div className="text-8xl font-black">25</div>
-            <div className="text-xl font-medium">
-              YEARS OF DIGITAL EXPERIENCE
-            </div>
-          </div>
-        </div>
+         
       </div>
     </>
   );
