@@ -12,7 +12,7 @@ export default function Nav() {
           <div>Case Study</div>
           <Link href={"/portfolio"}> <div>Portfolio</div> </Link>
         </div>
-        <Link href={"https://www.upwork.com/fl/~01aebf3d6d964328b3"}>
+        <Link href={"https://www.upwork.com/freelancers/alikhan852"}>
         <Button className="bg-green-600 hover:bg-opacity-55 hover:bg-green-600">Visit Up-Work </Button>
         </Link>
       </div>
