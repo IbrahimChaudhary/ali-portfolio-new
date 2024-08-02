@@ -18,13 +18,13 @@ export default function Ham() {
         >
           {navLinks.map((navLink: navLinksTypes) => {
             return (
-              <Link
+              <a
                  // Adding a key prop is necessary for mapping elements
                 className="text-neutral-400 my-3 hover:text-white transition-all ease-linear"
                 href={navLink.link}
               >
                 {navLink.title}
-              </Link>
+              </a>
             );
           })}
         </SheetContent>

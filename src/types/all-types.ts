@@ -1,4 +1,6 @@
 import React from "react";
+import { UrlObject } from "url";
+
 export type skillCardType = {
   time: string;
   post: string;
@@ -25,7 +27,7 @@ export type testimonialsTypes = {
 };
 export type navLinksTypes = {
   title: string;
-  link: string;
+  link: string ;
 };
 export type directionCardTypes ={
   img: string;

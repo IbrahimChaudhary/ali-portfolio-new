@@ -33,7 +33,7 @@ export const DirectionAwareHover = ({
     
       ref={ref}
       className={cn(
-        "md:h-full w-60 h-60 md:w-full bg-transparent rounded-lg overflow-hidden group/card relative",
+        "md:h-full  md:w-full bg-transparent rounded-lg overflow-hidden group/card relative",
         className
       )}
     >

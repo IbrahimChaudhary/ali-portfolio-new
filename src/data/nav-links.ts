@@ -5,7 +5,7 @@ export const navLinks = [
   },
   {
     title: "Portfolio",
-    link: "/",
+    link: "/portfolio",
   },
   {
     title: "Case Study",
