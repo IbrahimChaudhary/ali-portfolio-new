@@ -176,7 +176,7 @@ const caseStudy2: caseStudyTypes = {
   }
    const caseStudy3: caseStudyTypes = {
     id: 3,
-    bannerImg: "/case-studies-banner/casestudy-3.jpg",
+    bannerImg: "/case-studies-banner/casestudy-3.png",
     resultImage: "/case-studies-result/result-3.png",
     headings: [
       {
@@ -218,7 +218,7 @@ const caseStudy2: caseStudyTypes = {
             description: {
               bullet: [
                 "Designing the complete website",
-                "Better navigation and buying experience using video tracking heat maps, etc.",
+                "Better navigation and buying experience using video tracking heat mapsa",
                 "Implementation of Facebook pixel, mouse flow, GTM, etc.",
                 "Setting up cart abandonment emails",
                 "Setting up website abandonment banners",

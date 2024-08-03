@@ -8,8 +8,10 @@ import Link from "next/link";
 export default function Ham() {
   return (
     <div className="flex lg:hidden py-4 w-full justify-between items-center">
-      <img className="w-[29%]" src="/personal/ali portfolio-logo.png" alt="Ali Khan Logo" />
-      <Link href={"https://www.upwork.com/freelancers/alikhan852"}>
+       <div className="w-[40%] mr-5">
+        <Link href={"/"} > <img  className="w-full" src="/personal/ali portfolio-logo.png" alt="" /></Link>
+        </div>
+      <Link href={"https://www.upwork.com/freelancers/alikhan852"} className="w-[50%] ml-5">
         <Button className="bg-green-600 hover:bg-opacity-55 hover:bg-green-600 ">Up-Work </Button>
         </Link>
       <Sheet>

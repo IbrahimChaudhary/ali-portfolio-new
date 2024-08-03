@@ -1,5 +1,3 @@
-
-
 export default function Hero() {
   return (
     <div className="relative bg-black text-white flex items-center justify-center overflow-hidden -mt-32  md:-mt-0 -z-50">
