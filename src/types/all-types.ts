@@ -34,6 +34,10 @@ export type directionCardTypes ={
   head: string;
 }
 
+// export type tickerType={
+//   val:number;
+// }
+
 export type caseStudyTypes ={
   id:number;
   bannerImg: string;
