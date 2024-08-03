@@ -9,11 +9,11 @@ export const portfolioCardPageData: directionCardTypes[] = [
     img: "/portfolio/logo real estate.png",
   },
   {
-      head: "SKIN CARE",
+      head: "SOCIAL MEDIA DESIGN",
     img: "/portfolio/skin care social.png",
   },
   {
-      head: "PIT STOP BRANDING",
+      head: "PACKAGING DESIGN",
     img: "/portfolio/all-purpose.png",
   },
 
@@ -28,7 +28,7 @@ export const portfolioCardPageData: directionCardTypes[] = [
   },
 
   {
-    head: "PIT STOP BRANDING",
+    head: "PACKAGING DESIGN",
     img: "/portfolio/OILS.png",
   },
 

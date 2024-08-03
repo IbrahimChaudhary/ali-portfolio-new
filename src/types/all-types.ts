@@ -33,3 +33,27 @@ export type directionCardTypes ={
   img: string;
   head: string;
 }
+
+export type caseStudyTypes ={
+  id:number;
+  bannerImg: string;
+  resultImage?:string;
+  headings:{
+    title:string;
+    description?:{
+      simple?:string;
+      bold?:string;
+      bullet?:string[]
+    }
+    subHeadings?:{
+      title:string
+      description?:{
+        simple?:string;
+        bold?:string;
+        bullet?:string[]
+      }
+    }[]
+
+
+  }[]
+}

@@ -9,21 +9,21 @@ export const skillCardData: skillCardType[] = [
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent rhoncus lectus nisi",
   },
   {
-    time: "Oct,22 - Nov,23",
+    time: "Oct22 - Nov23",
     post: "Senior Graphic Designer",
     company: "Progressive Marketing",
     description:
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent rhoncus lectus nisi",
   },
   {
-    time: "Sep,21 - Sep,22",
+    time: "Sep21 - Sep22",
     post: "Graphic Designer",
     company: "Edyllin Technologies",
     description:
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent rhoncus lectus nisi",
   },
   {
-    time: "Dec,19 - Aug,21",
+    time: "Dec19 - Aug21",
     post: "Internship Program Leading To Job",
     company: "TechnoCues",
     description:

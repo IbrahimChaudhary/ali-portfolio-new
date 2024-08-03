@@ -2,12 +2,16 @@ import { Menu } from "lucide-react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { navLinks } from "@/data/nav-links";
 import { navLinksTypes } from "@/types/all-types";
+import { Button } from "./ui/button";
 import Link from "next/link";
 
 export default function Ham() {
   return (
     <div className="flex lg:hidden py-4 w-full justify-between items-center">
       <img className="w-[29%]" src="/personal/ali portfolio-logo.png" alt="Ali Khan Logo" />
+      <Link href={"https://www.upwork.com/freelancers/alikhan852"}>
+        <Button className="bg-green-600 hover:bg-opacity-55 hover:bg-green-600 ">Up-Work </Button>
+        </Link>
       <Sheet>
         <SheetTrigger asChild>
           <Menu className="cursor-pointer" size={29} />

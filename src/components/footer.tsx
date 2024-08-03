@@ -2,7 +2,7 @@ import { FacebookIcon ,TwitterIcon , InstagramIcon , LinkedinIcon } from "lucide
 
 export default function Footer() {
   return (
-    <footer className="bg-black text-white py-8">
+    <footer className="bg-black text-white py-8 mt-6">
       <div className="container mx-auto text-center">
         <div className="mb-4">
           <h1 className="text-4xl font-bold">ALI KHAN</h1>
@@ -10,9 +10,9 @@ export default function Footer() {
         </div>
         <nav className="mb-4">
           <ul className="flex justify-center space-x-6">
-            <li><a href="#home" className="hover:text-gray-400">Home</a></li>
-            <li><a href="#services" className="hover:text-gray-400">Portfolio</a></li>
-            <li><a href="#blog" className="hover:text-gray-400">Case Study</a></li>
+            <li><a href="/" className="hover:text-gray-400">Home</a></li>
+            <li><a href="/portfolio" className="hover:text-gray-400">Portfolio</a></li>
+            <li><a href="/caseStudy" className="hover:text-gray-400">Case Study</a></li>
           </ul>
         </nav>
         
