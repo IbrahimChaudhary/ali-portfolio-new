@@ -5,10 +5,10 @@ export default function Letstalk() {
     return (
        
         <Link href={"https://www.upwork.com/freelancers/alikhan852"} className="">
-        <div className=" flex flex-col md:flex-row  items-center  justify-between bg-red-600 mt-[10%] p-6 md:p-14">
+        <div className=" flex flex-col md:flex-row  items-center  justify-between bg-red-600 mt-[10%] p-5 md:p-14">
           <h1 className="text-6xl font-bold text-white">Let's talk.</h1>
 
-          <button className="mt-7 md:mt-0  px-6 py-3 bg-white text-black font-bold text-xl hover:opacity-80">
+          <button className="mt-7 md:mt-0  px-6 py-3 bg-white text-black font-bold md:text-xl text-lg hover:opacity-80">
             Let's talk — Send a message
           </button>
         </div>

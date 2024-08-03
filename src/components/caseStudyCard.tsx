@@ -16,13 +16,13 @@ export function ThreeDCardDemo() {
           <a href={`/caseStudy/${caseStudy.id}`} key={caseStudy.id}>
             <div className="flex flex-col items-center cursor-pointer">
               <CardContainer className="inter-var">
-                <CardBody className="bg-gray-50 relative group/card dark:hover:shadow-2xl dark:hover:shadow-emerald-500/[0.1] dark:bg-black dark:border-white/[0.2] border-black/[0.1] w-auto sm:w-[34rem] h-auto rounded-xl border">
-                  <CardItem translateZ="100" className="w-full">
+                <CardBody className="bg-gray-50 relative group/card dark:hover:shadow-2xl dark:hover:shadow-emerald-500/[0.1] dark:bg-black dark:border-white/[0.2] border-black/[0.1] w-full sm:w-[34rem] h-auto rounded-xl border">
+                  <CardItem translateZ="70" className="w-full">
                     <Image
                       src={caseStudy.bannerImg}
                       height="1000"
                       width="1000"
-                      className="h-full w-full object-contain rounded-xl group-hover/card:shadow-xl"
+                      className="h-full w-full rounded-xl group-hover/card:shadow-xl"
                       alt="thumbnail"
                     />
                   </CardItem>

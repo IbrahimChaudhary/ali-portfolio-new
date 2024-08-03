@@ -9,7 +9,7 @@ export const navLinks = [
   },
   {
     title: "Case Study",
-    link: "/",
+    link: "/caseStudy",
   },
   
 ];
