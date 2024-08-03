@@ -17,7 +17,7 @@ export default function Nav() {
 
         <div className="">
         <Link href={"https://www.upwork.com/freelancers/alikhan852"}>
-        <Button className="bg-green-600 hover:bg-opacity-55 hover:bg-green-600">Visit Up-Work </Button>
+        <Button className="bg-green-600 hover:bg-opacity-55 hover:bg-green-600">Visit Up Work </Button>
         </Link>
         </div>
       </div>

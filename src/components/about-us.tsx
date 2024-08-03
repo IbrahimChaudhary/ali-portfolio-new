@@ -9,7 +9,7 @@ export default function Aboutus() {
 
       <div className="my-12 flex md:flex-row flex-col items-center justify-between">
         
-        <div className="relative h-[500px] my-12 pb-11 md:pl-7 w-full md:w-[46%] flex items-end">
+        <div className="relative h-[350px] md:h-[500px] my-12 pb-11 md:pl-7 w-full md:w-[46%] flex items-end">
           <div className="absolute inset-0 bg-center bg-no-repeat bg-contain bg-[url('/personal/pic2.png')] opacity-80"></div>
           <div className="absolute inset-0 bg-black opacity-20"></div>
           <div className="relative opacity-100 z-10  border-l border-b border-l-white h-[40%] w-[60%] flex justify-end  flex-col pb-6 px-5 ml-6 md:ml-0">
