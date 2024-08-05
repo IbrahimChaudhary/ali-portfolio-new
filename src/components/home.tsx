@@ -25,6 +25,7 @@ import { WorkCarousel } from "./work-carousel";
 export default function Home() {
   return (
     <>
+    
       <div className="w-full max-w-[1370px] min-w-[300px] px-3 ">
         <Nav />
         <Ham />
