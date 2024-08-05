@@ -10,7 +10,7 @@ export default function Contact() {
       ALI KHAN
     </h1>
     <p className="-mt-10 md:mt-32">
-      I am Ali, a highly skilled and versatile professional specializing in graphic design, UI/UX design, digital marketing, and development. My journey in the digital world has equipped me with a diverse skill set and a passion for creating innovative solutions that make a real impact.
+    My Mission is to deliver top-notch designs and digital solutions that make brands shine. My mission is to understand the unique needs of each client and provide customized solutions that align with their goals.
     </p>
   </div>
 </div>

@@ -28,7 +28,9 @@ export default function Aboutus() {
             Transforming Creativity into Reality
         </div>
         <div className="text-[#ECECEC] my-3">
-        I am Ali, a passionate graphic designer, UI/UX designer, digital marketer, and  developer. With a keen eye for detail and a love for creative designs, I strive to bring innovative solutions to life. 
+        I am Ali, a professional in graphic design, UI/UX design, digital marketing, and development. My creativity and attention to detail drive impactful solutions.
+
+        My mission is to inspire and transform businesses with exceptional design and marketing services, enabling all to thrive and succeed.
         </div>
         <div className="flex flex-col">
           <AccordionDemo/>

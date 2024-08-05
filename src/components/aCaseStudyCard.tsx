@@ -21,10 +21,10 @@ export default function CaseStudy({ data }: CaseStudyProps) {
           )}
         </div>
       </div>
-      <div className="content px-6">
+      <div className="content px-6 ">
         {data.headings.slice(0, -1).map((heading, index) => (
           <div key={index} className="heading-section mb-6 border-b-[1px] border-white pb-4">
-            <div className="block md:flex justify-between items-center">
+            <div className="block md:flex justify-between items-center ">
               {index > 0 && (
                 <h2 className="text-2xl font-bold w-full mb-2">{heading.title}</h2>
               )}
@@ -36,7 +36,7 @@ export default function CaseStudy({ data }: CaseStudyProps) {
               )}
             </div>
             {heading.description && heading.description.bullet && (
-              <div className="bullet-list flex w-full md:w-[75%] mt-4">
+              <div className="bullet-list flex w-full md:w-[75%] mt-4 ">
                 <ul className="list-disc -mt-3 md:-mt-0 list-outside ml-4">
                   {heading.description.bullet.map((item, idx) => (
                     <li key={idx} className="mb-3">{item}</li>
@@ -45,10 +45,10 @@ export default function CaseStudy({ data }: CaseStudyProps) {
               </div>
             )}
             {heading.subHeadings && heading.subHeadings.map((subHeading, subIndex) => (
-              <div key={subIndex} className="sub-heading-section pl-4 border-l-2 border-gray-200 mt-4">
-                <div className="block md:flex items-center my-6 w-full md:w-[120%]">
+              <div key={subIndex} className="sub-heading-section pl-4 border-gray-200 mt-4 border-t-[1px]">
+                <div className="block md:flex items-center my-6 w-full md:w-[120%] ">
                   <h3 className="text-xl font-semibold mb-2 w-full md:w-1/4">{subHeading.title}</h3>
-                  <div className="w-full md:w-3/4">
+                  <div className="w-full md:w-3/4 ">
                     {subHeading.description && (
                       <div className="description">
                         {subHeading.description.simple && <p className="mb-2">{subHeading.description.simple}</p>}
@@ -56,7 +56,7 @@ export default function CaseStudy({ data }: CaseStudyProps) {
                       </div>
                     )}
                     {subHeading.description && subHeading.description.bullet && (
-                      <div className="bullet-list mt-4">
+                      <div className="bullet-list mt-4 ">
                         <ul className="list-disc list-outside ml-0 md:ml-[39.5%] border-none w-full md:w-[45%] p-6">
                           {subHeading.description.bullet.map((item, subIdx) => (
                             <li key={subIdx} className="mb-1">{item}</li>

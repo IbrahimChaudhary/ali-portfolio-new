@@ -12,7 +12,7 @@ export default function Ham() {
         <Link href={"/"} > <img  className="w-full" src="/personal/ali portfolio-logo.png" alt="" /></Link>
         </div>
       <Link href={"https://www.upwork.com/freelancers/alikhan852"} className="w-[50%] ml-5">
-        <Button className="bg-green-600 hover:bg-opacity-55 hover:bg-green-600 ">Up-Work </Button>
+        <Button className="bg-green-600 hover:bg-opacity-55 hover:bg-green-600 ">Up Work </Button>
         </Link>
       <Sheet>
         <SheetTrigger asChild>
